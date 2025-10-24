@@ -28,6 +28,7 @@ const User = mongoose.model('User', userSchema);
 
 // Ruta de Login
 app.post('/api/login', async (req, res) => {
+  console.log('Datos recibidos:', req.body);
   try {
     const { username, password } = req.body;
     
